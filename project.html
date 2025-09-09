@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Portfolio - Academic Hub</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); }
+        .card-hover { transition: transform 0.3s ease, box-shadow 0.3s ease; }
+        .card-hover:hover { transform: translateY(-5px); box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1); }
+        .progress-bar { transition: width 0.8s ease-in-out; }
+    </style>
+</head>
+<body class="bg-gray-50">
+    <!-- Navigation -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="flex justify-between items-center py-4">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 bg-blue-600 rounded-lg flex items-center justify-center">
+                        <span class="text-white font-bold text-sm">SP</span>
+                    </div>
+                    <span class="font-semibold text-xl text-gray-800">Student Portfolio</span>
+                </div>
+                <div class="hidden md:flex space-x-6">
+                    <a href="#home" class="nav-link text-gray-600 hover:text-blue-600 font-medium transition-colors">Home</a>
+                    <a href="#about" class="nav-link text-gray-600 hover:text-blue-600 font-medium transition-colors">About</a>
+                    <a href="#courses" class="nav-link text-gray-600 hover:text-blue-600 font-medium transition-colors">Courses</a>
+                    <a href="#projects" class="nav-link text-gray-600 hover:text-blue-600 font-medium transition-colors">Projects</a>
+                    <a href="#achievements" class="nav-link text-gray-600 hover:text-blue-600 font-medium transition-colors">Achievements</a>
+                    <a href="#contact" class="nav-link text-gray-600 hover:text-blue-600 font-medium transition-colors">Contact</a>
+                </div>
+                <button id="mobile-menu-btn" class="md:hidden text-gray-600">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white py-20">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <div class="mb-8">
+                <div class="w-32 h-32 bg-white rounded-full mx-auto mb-6 flex items-center justify-center shadow-xl">
+                    <span class="text-6xl">👨‍🎓</span>
+                </div>
+                <h1 class="text-5xl font-bold mb-4">D.ROHITH</h1>
+                <p class="text-xl mb-2">Computer Science Student</p>
+                <p class="text-lg opacity-90">MOHAN BABU UNIVERSITY • Class of 2025</p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-4 mb-8">
+                <span class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm font-medium">Web Development</span>
+                <span class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm font-medium">Machine Learning</span>
+                <span class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm font-medium">Data Science</span>
+            </div>
+            <button class="bg-white text-blue-600 px-8 py-3 rounded-lg font-semibold hover:bg-gray-100 transition-colors shadow-lg">
+                View My Work
+            </button>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">About Me</h2>
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-6">
+                        I'm a passionate Computer Science student with a strong interest in web development and artificial intelligence. 
+                        Currently pursuing my Bachelor's degree with a focus on creating innovative solutions to real-world problems.
+                    </p>
+                    <p class="text-gray-600 text-lg leading-relaxed mb-8">
+                        When I'm not coding, you can find me participating in hackathons, contributing to open-source projects, 
+                        or exploring the latest tech trends. I believe in continuous learning and pushing the boundaries of what's possible.
+                    </p>
+                    <div class="flex flex-wrap gap-3">
+                        <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium">JavaScript</span>
+                        <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium">Python</span>
+                        <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium">React</span>
+                        <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm font-medium">Node.js</span>
+                        <span class="bg-red-100 text-red-800 px-3 py-1 rounded-full text-sm font-medium">Java</span>
+                    </div>
+                </div>
+                <div class="space-y-6">
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium text-gray-700">Programming</span>
+                            <span class="text-gray-600">90%</span>
+                        </div>
+                        <div class="bg-gray-200 rounded-full h-3">
+                            <div class="bg-blue-600 h-3 rounded-full progress-bar" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium text-gray-700">Web Development</span>
+                            <span class="text-gray-600">85%</span>
+                        </div>
+                        <div class="bg-gray-200 rounded-full h-3">
+                            <div class="bg-green-600 h-3 rounded-full progress-bar" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium text-gray-700">Data Analysis</span>
+                            <span class="text-gray-600">75%</span>
+                        </div>
+                        <div class="bg-gray-200 rounded-full h-3">
+                            <div class="bg-purple-600 h-3 rounded-full progress-bar" style="width: 75%"></div>
+                        </div>
+                    </div>
+                    <div>
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium text-gray-700">Machine Learning</span>
+                            <span class="text-gray-600">70%</span>
+                        </div>
+                        <div class="bg-gray-200 rounded-full h-3">
+                            <div class="bg-yellow-600 h-3 rounded-full progress-bar" style="width: 70%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section id="courses" class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Current Courses</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="bg-white rounded-xl p-6 shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">💻</span>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-800">Data Structures</h3>
+                            <p class="text-sm text-gray-600">CS 301</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Advanced algorithms and data structure implementation with focus on efficiency and optimization.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm font-medium">A-</span>
+                        <span class="text-sm text-gray-500">Fall 2024</span>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-purple-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">🤖</span>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-800">Machine Learning</h3>
+                            <p class="text-sm text-gray-600">CS 445</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Introduction to ML algorithms, neural networks, and practical applications in various domains.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm font-medium">B+</span>
+                        <span class="text-sm text-gray-500">Fall 2024</span>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-green-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">🌐</span>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-800">Web Development</h3>
+                            <p class="text-sm text-gray-600">CS 350</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Full-stack web development using modern frameworks and best practices for scalable applications.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm font-medium">A</span>
+                        <span class="text-sm text-gray-500">Fall 2024</span>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-yellow-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">📊</span>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-800">Database Systems</h3>
+                            <p class="text-sm text-gray-600">CS 380</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Database design, SQL optimization, and distributed database management systems.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm font-medium">B+</span>
+                        <span class="text-sm text-gray-500">Fall 2024</span>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-red-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">🔒</span>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-800">Cybersecurity</h3>
+                            <p class="text-sm text-gray-600">CS 420</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">Network security, cryptography, and ethical hacking techniques for system protection.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-sm font-medium">A-</span>
+                        <span class="text-sm text-gray-500">Fall 2024</span>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-12 h-12 bg-indigo-100 rounded-lg flex items-center justify-center mr-4">
+                            <span class="text-2xl">📱</span>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-gray-800">Mobile Development</h3>
+                            <p class="text-sm text-gray-600">CS 460</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600 mb-4">iOS and Android app development using native and cross-platform technologies.</p>
+                    <div class="flex justify-between items-center">
+                        <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-sm font-medium">B+</span>
+                        <span class="text-sm text-gray-500">Fall 2024</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-16 bg-white">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Featured Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-lg card-hover">
+                    <div class="h-48 bg-gradient-to-br from-blue-400 to-blue-600 flex items-center justify-center">
+                        <span class="text-6xl text-white">🛒</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-xl mb-2 text-gray-800">E-Commerce Platform</h3>
+                        <p class="text-gray-600 mb-4">Full-stack web application with user authentication, payment integration, and admin dashboard.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs">React</span>
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">Node.js</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-xs">MongoDB</span>
+                        </div>
+                        <button class="w-full bg-blue-600 text-white py-2 rounded-lg hover:bg-blue-700 transition-colors">
+                            View Project
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-lg card-hover">
+                    <div class="h-48 bg-gradient-to-br from-purple-400 to-purple-600 flex items-center justify-center">
+                        <span class="text-6xl text-white">🧠</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-xl mb-2 text-gray-800">AI Chatbot</h3>
+                        <p class="text-gray-600 mb-4">Intelligent chatbot using natural language processing for customer service automation.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-purple-100 text-purple-800 px-2 py-1 rounded text-xs">Python</span>
+                            <span class="bg-red-100 text-red-800 px-2 py-1 rounded text-xs">TensorFlow</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs">Flask</span>
+                        </div>
+                        <button class="w-full bg-purple-600 text-white py-2 rounded-lg hover:bg-purple-700 transition-colors">
+                            View Project
+                        </button>
+                    </div>
+                </div>
+
+                <div class="bg-gray-50 rounded-xl overflow-hidden shadow-lg card-hover">
+                    <div class="h-48 bg-gradient-to-br from-green-400 to-green-600 flex items-center justify-center">
+                        <span class="text-6xl text-white">📊</span>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="font-semibold text-xl mb-2 text-gray-800">Data Visualization Tool</h3>
+                        <p class="text-gray-600 mb-4">Interactive dashboard for analyzing and visualizing large datasets with real-time updates.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-green-100 text-green-800 px-2 py-1 rounded text-xs">D3.js</span>
+                            <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded text-xs">React</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-2 py-1 rounded text-xs">Python</span>
+                        </div>
+                        <button class="w-full bg-green-600 text-white py-2 rounded-lg hover:bg-green-700 transition-colors">
+                            View Project
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="py-16 bg-gray-50">
+        <div class="max-w-6xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Achievements & Awards</h2>
+            <div class="grid md:grid-cols-2 gap-8">
+                <div class="bg-white rounded-xl p-6 shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-3xl">🏆</span>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-lg text-gray-800">Dean's List</h3>
+                            <p class="text-gray-600">Spring 2024</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">Achieved GPA of 3.8+ for outstanding academic performance in Computer Science program.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-3xl">🥇</span>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-lg text-gray-800">Hackathon Winner</h3>
+                            <p class="text-gray-600">TechCrunch Disrupt 2024</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">First place in the AI/ML category for developing an innovative healthcare solution.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-3xl">🎓</span>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-lg text-gray-800">Scholarship Recipient</h3>
+                            <p class="text-gray-600">Merit-based Award</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">Received full tuition scholarship for academic excellence and community involvement.</p>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-lg card-hover">
+                    <div class="flex items-center mb-4">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mr-4">
+                            <span class="text-3xl">👨‍💻</span>
+                        </div>
+                        <div>
+                            <h3 class="font-semibold text-lg text-gray-800">Open Source Contributor</h3>
+                            <p class="text-gray-600">GitHub Recognition</p>
+                        </div>
+                    </div>
+                    <p class="text-gray-600">Active contributor to major open-source projects with 500+ commits and 50+ stars.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-16 bg-white">
+        <div class="max-w-4xl mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-gray-800">Get In Touch</h2>
+            <div class="grid md:grid-cols-2 gap-12">
+                <div>
+                    <h3 class="text-xl font-semibold mb-6 text-gray-800">Contact Information</h3>
+                    <div class="space-y-4">
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-blue-100 rounded-lg flex items-center justify-center mr-4">
+                                <span class="text-xl">📧</span>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">Email</p>
+                                <p class="text-gray-600">rohithrohith73828@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-green-100 rounded-lg flex items-center justify-center mr-4">
+                                <span class="text-xl">📱</span>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">Phone</p>
+                                <p class="text-gray-600">+ 93914-75319</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-purple-100 rounded-lg flex items-center justify-center mr-4">
+                                <span class="text-xl">💼</span>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">LinkedIn</p>
+                                <p class="text-gray-600">linkedin.com/in/rohith</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center">
+                            <div class="w-10 h-10 bg-gray-100 rounded-lg flex items-center justify-center mr-4">
+                                <span class="text-xl">🐙</span>
+                            </div>
+                            <div>
+                                <p class="font-medium text-gray-800">GitHub</p>
+                                <p class="text-gray-600">github.com/rohith</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl font-semibold mb-6 text-gray-800">Send a Message</h3>
+                    <form class="space-y-4" id="contact-form">
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Name</label>
+                            <input type="text" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Your Name">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email</label>
+                            <input type="email" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="your.email@example.com">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent" placeholder="Your message here..."></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-blue-600 text-white py-3 rounded-lg font-semibold hover:bg-blue-700 transition-colors">
+                            Send Message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-8">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="mb-4">&copy; 2024 Alex Johnson. All rights reserved.</p>
+            <p class="text-gray-400">Built with passion for learning and innovation</p>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const nav = document.querySelector('nav');
+        
+        mobileMenuBtn.addEventListener('click', function() {
+            // Simple mobile menu functionality
+            alert('Mobile menu would open here! This is a demo version.');
+        });
+
+        // Contact form submission
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Thank you for your message! This is a demo form - in a real website, this would send your message.');
+        });
+
+        // Project buttons
+        document.querySelectorAll('button').forEach(button => {
+            if (button.textContent.includes('View Project')) {
+                button.addEventListener('click', function() {
+                    alert('Project details would open here! This showcases your academic work.');
+                });
+            }
+        });
+
+        // Animate progress bars on scroll
+        const observerOptions = {
+            threshold: 0.5,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const progressBars = entry.target.querySelectorAll('.progress-bar');
+                    progressBars.forEach(bar => {
+                        const width = bar.style.width;
+                        bar.style.width = '0%';
+                        setTimeout(() => {
+                            bar.style.width = width;
+                        }, 200);
+                    });
+                }
+            });
+        }, observerOptions);
+
+        const aboutSection = document.getElementById('about');
+        if (aboutSection) {
+            observer.observe(aboutSection);
+        }
+
+        // Add active state to navigation
+        window.addEventListener('scroll', function() {
+            const sections = document.querySelectorAll('section[id]');
+            const navLinks = document.querySelectorAll('.nav-link');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('text-blue-600');
+                link.classList.add('text-gray-600');
+                if (link.getAttribute('href') === '#' + current) {
+                    link.classList.remove('text-gray-600');
+                    link.classList.add('text-blue-600');
+                }
+            });
+        });
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'97c390eb54979374',t:'MTc1NzM4ODE5OC4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
